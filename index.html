@@ -173,8 +173,9 @@ footer .brand{margin-bottom:6px}
 
 <header>
   <div class="brand">URBACAN<small>REAL ESTATE</small></div>
-  <a class="wa sm" href="https://wa.me/34642734058?text=Hola%2C%20me%20gustar%C3%ADa%20visitar%20el%20piso%20de%20la%20calle%20La%20Naval%2C%2080%20%28Las%20Palmas%29" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-wa"/></svg><span class="t">Pedir visita</span><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">por WhatsApp</span></a>
+  <a class="wa sm" href="https://wa.me/34642734058?text=Hola%2C%20me%20gustar%C3%ADa%20visitar%20el%20piso%20de%20la%20calle%20La%20Naval%2C%2080%20%28Las%20Palmas%29%20y%20acepto%20que%20me%20escrib%C3%A1is%20por%20WhatsApp." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-wa"/></svg><span class="t">Pedir visita</span><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">por WhatsApp</span></a>
 </header>
+<p class="wa-aviso" style="margin:0;padding:6px 18px;background:var(--ink);color:var(--cream);opacity:.8;font-size:.75rem;line-height:1.35;text-align:center">Al pulsar, se abrirá WhatsApp con un mensaje en el que aceptas que te escribamos.</p>
 
 <main>
 <h1>Piso en venta en La Naval, 80</h1>
@@ -224,7 +225,8 @@ footer .brand{margin-bottom:6px}
 
 <div class="cta-block">
   <p>Coordinamos la visita cuando mejor le venga.</p>
-  <a class="wa" id="caracteristicas" href="https://wa.me/34642734058?text=Hola%2C%20me%20gustar%C3%ADa%20visitar%20el%20piso%20de%20la%20calle%20La%20Naval%2C%2080%20%28Las%20Palmas%29" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-wa"/></svg><span class="t">Visitar el piso de la calle La Naval, 80</span></a>
+  <a class="wa" id="caracteristicas" href="https://wa.me/34642734058?text=Hola%2C%20me%20gustar%C3%ADa%20visitar%20el%20piso%20de%20la%20calle%20La%20Naval%2C%2080%20%28Las%20Palmas%29%20y%20acepto%20que%20me%20escrib%C3%A1is%20por%20WhatsApp." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-wa"/></svg><span class="t">Visitar el piso de la calle La Naval, 80</span></a>
+  <p class="wa-aviso" style="margin:8px 0 0;font-size:.78rem;line-height:1.4;color:inherit;opacity:.75;text-align:center">Al pulsar, se abrirá WhatsApp con un mensaje en el que aceptas que te escribamos.</p>
 </div>
 
 <h2>Ubicación</h2>
@@ -257,7 +259,8 @@ footer .brand{margin-bottom:6px}
   <div class="box">
     <h2>Piso en La Naval, 80 · <span style="white-space:nowrap">235.000 €</span></h2>
     <p>Escríbanos por WhatsApp y le enviamos más información o le reservamos una visita.</p>
-    <a class="wa" href="https://wa.me/34642734058?text=Hola%2C%20me%20gustar%C3%ADa%20visitar%20el%20piso%20de%20la%20calle%20La%20Naval%2C%2080%20%28Las%20Palmas%29" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-wa"/></svg><span class="t">Visitar el piso de la calle La Naval, 80</span></a>
+    <a class="wa" href="https://wa.me/34642734058?text=Hola%2C%20me%20gustar%C3%ADa%20visitar%20el%20piso%20de%20la%20calle%20La%20Naval%2C%2080%20%28Las%20Palmas%29%20y%20acepto%20que%20me%20escrib%C3%A1is%20por%20WhatsApp." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-wa"/></svg><span class="t">Visitar el piso de la calle La Naval, 80</span></a>
+  <p class="wa-aviso" style="margin:8px 0 0;font-size:.78rem;line-height:1.4;color:inherit;opacity:.75;text-align:center">Al pulsar, se abrirá WhatsApp con un mensaje en el que aceptas que te escribamos.</p>
   </div>
 </section>
 
@@ -349,11 +352,11 @@ footer .brand{margin-bottom:6px}
     var f=document.getElementById('lead');if(!f)return;
     var URL_LEADS='https://jbojoeifhrdjyqvfbapd.supabase.co/rest/v1/landing_leads',
         KEY='sb_publishable_UXO8yRZbDuQtBstizm7nGg_hu30f373',
-        WA_URL='https://wa.me/34642734058?text=Hola%2C%20me%20gustar%C3%ADa%20visitar%20el%20piso%20de%20la%20calle%20La%20Naval%2C%2080%20%28Las%20Palmas%29',
+        WA_URL='https://wa.me/34642734058?text=Hola%2C%20me%20gustar%C3%ADa%20visitar%20el%20piso%20de%20la%20calle%20La%20Naval%2C%2080%20%28Las%20Palmas%29%20y%20acepto%20que%20me%20escrib%C3%A1is%20por%20WhatsApp.',
         TEXTO='Acepto que Urbacan Real Estate me contacte por WhatsApp o teléfono sobre este piso. Más información en la Política de privacidad',
         err=document.getElementById('leadError'),res=document.getElementById('leadRes'),btn=f.querySelector('.enviar');
     function aviso(t){err.textContent=t;err.hidden=!t}
-    function enlaceWa(txt){return '<a id="formulario" href="'+WA_URL+'" target="_blank" rel="noopener">'+txt+'</a>'}
+    function enlaceWa(txt){return '<a id="formulario" href="'+WA_URL+'" target="_blank" rel="noopener">'+txt+'</a><small style="display:block;margin-top:6px;font-size:.78rem;line-height:1.4;opacity:.75">Al pulsar, se abrirá WhatsApp con un mensaje en el que aceptas que te escribamos.</small>'}
     f.addEventListener('submit',function(e){
       e.preventDefault();
       try{
